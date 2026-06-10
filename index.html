@@ -1,1 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rastreador do Campo à Mesa - Agrinho 2026</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
+    <header class="main-header">
+        <div class="header-container">
+            <h1>Rastreabilidade AgroParaná</h1>
+            <p>Conectando a inovação do campo ao consumo consciente na cidade</p>
+        </div>
+    </header>
+
+    <main class="app-container">
+
+        <section class="search-section" aria-labelledby="search-title">
+            <h2 id="search-title">Consulte a Origem do seu Alimento</h2>
+            <p>Insira o número do lote impresso no selo de qualidade (Ex: 101 a 105) para rastrear a jornada de excelência.</p>
+            
+            <form class="search-form" id="tracker-form" novalidate>
+                <label for="lot-input">Código Numérico do Lote:</label>
+                <input 
+                    type="number" 
+                    id="lot-input" 
+                    placeholder="Digite o número do lote (ex: 102)" 
+                    required
+                >
+                <button type="submit" class="btn-search">Rastrear Alimento</button>
+            </form>
+
+            <div id="error-message-box" class="error-box" hidden aria-live="assertive"></div>
+        </section>
+
+        <section class="result-section" id="result-section" hidden aria-labelledby="result-title">
+            <h2 id="result-title">Resultado da Rastreabilidade</h2>
+            
+            <article class="product-card">
+                <header class="product-header">
+                    <h3 id="product-name">Nome do Produto</h3>
+                    <span id="product-badge" class="badge">Selo de Ouro</span>
+                </header>
+                
+                <div class="product-details-grid">
+                    <section class="detail-block">
+                        <h4>Origem e Gestão</h4>
+                        <p><strong>Propriedade:</strong> <span id="farm-name">-</span></p>
+                        <p><strong>Suporte Técnico:</strong> Assistência Técnica e Gerencial (ATeG) do SENAR-PR</p>
+                    </section>
+
+                    <section class="detail-block">
+                        <h4>Práticas Sustentáveis (ESG)</h4>
+                        <p><strong>Manejo:</strong> Controle biológico e Manejo Integrado de Pragas (MIP)</p>
+                        <p><strong>Sanidade & Meio Ambiente:</strong> Cadastro Ambiental Rural (CAR) ativo e rigoroso controle sanitário</p>
+                    </section>
+
+                    <section class="detail-block">
+                        <h4>Premiações e Reconhecimento</h4>
+                        <p id="product-award">Certificado oficial de excelência do Paraná.</p>
+                    </section>
+                </div>
+            </article>
+        </section>
+
+        <section class="education-section" aria-labelledby="edu-title">
+            <h2 id="edu-title">Educação e Inovação no Campo</h2>
+            <p>A excelência dos produtos paranaenses não acontece por acaso. Ela é fruto da dedicação dos produtores que se capacitam constantemente através de cursos gratuitos promovidos pelo <strong>Sistema FAEP/SENAR-PR</strong>.</p>
+            <p>Ao consumir alimentos rastreáveis, você valoriza a sustentabilidade, o bem-estar animal e a governança no agronegócio.</p>
+        </section>
+
+    </main>
+
+    <footer class="main-footer">
+        <p>© 2026 Concurso Agrinho - Categoria Programação. Desenvolvido por Alunos da 2ª Série do Ensino Médio.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
